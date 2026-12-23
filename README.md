@@ -1,6 +1,17 @@
 # CVE
 
-Vulnerabilities I found and reported, with write-ups and PoCs. Each directory is one CVE.
+26 CVEs that my teams and I found and reported, with write-ups and PoCs. Each directory is one CVE. The 2026 CVEs link to write-ups on [my blog](https://blog.ph4nt0m.xyz/en/blog/).
+
+---
+
+## 2026
+
+| CVE | Target | Bug type | Credit |
+|-----|--------|----------|--------|
+| [CVE-2026-107821](https://blog.ph4nt0m.xyz/en/blog/mariadb-frm-oob-read-vtable-hijack-rce/) | MariaDB | `.frm` parsing out-of-bounds read to RCE | Found by 배대식([pinebudweiser](https://github.com/pinebudweiser)), jointly credited |
+| [CVE-2026-52130](https://blog.ph4nt0m.xyz/en/blog/cve-2026-52130/) | llama.cpp | Uncontrolled recursion (DoS) | Individual research |
+| [CVE-2026-52131](https://blog.ph4nt0m.xyz/en/blog/cve-2026-52131/) | llama.cpp | Reachable assertion | Individual research |
+| [CVE-2026-52132](https://blog.ph4nt0m.xyz/en/blog/cve-2026-52132/) | llama.cpp | Negative `top_n` (DoS) | Individual research |
 
 ---
 
